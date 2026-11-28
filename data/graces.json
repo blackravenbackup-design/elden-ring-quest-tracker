@@ -1,0 +1,3192 @@
+[
+  {
+    "name": "The First Step",
+    "region": "Limgrave",
+    "map": "m60_42_36_00",
+    "pos": [
+      -12.83,
+      90.2,
+      -54.5
+    ]
+  },
+  {
+    "name": "Church of Elleh",
+    "region": "Limgrave",
+    "map": "m60_42_36_00",
+    "pos": [
+      -45.394,
+      91.74,
+      80.982
+    ]
+  },
+  {
+    "name": "Gatefront",
+    "region": "Limgrave",
+    "map": "m60_42_37_00",
+    "pos": [
+      13.61,
+      110.15,
+      110.21
+    ]
+  },
+  {
+    "name": "Waypoint Ruins Cellar",
+    "region": "Limgrave",
+    "map": "m60_44_36_00",
+    "pos": [
+      15.279,
+      80.399,
+      31.995
+    ]
+  },
+  {
+    "name": "Artist's Shack",
+    "region": "Limgrave",
+    "map": "m60_44_38_00",
+    "pos": [
+      -11.795,
+      93.1,
+      -24.964
+    ]
+  },
+  {
+    "name": "Third Church of Marika",
+    "region": "Limgrave",
+    "map": "m60_46_38_00",
+    "pos": [
+      -92.692,
+      2.97,
+      72.577
+    ]
+  },
+  {
+    "name": "Fort Haight West",
+    "region": "Limgrave",
+    "map": "m60_45_36_00",
+    "pos": [
+      116.255,
+      20.485,
+      -44.653
+    ]
+  },
+  {
+    "name": "Agheel Lake South",
+    "region": "Limgrave",
+    "map": "m60_44_35_00",
+    "pos": [
+      -38.214,
+      74.199,
+      47.274
+    ]
+  },
+  {
+    "name": "Mistwood Outskirts",
+    "region": "Limgrave",
+    "map": "m60_44_37_00",
+    "pos": [
+      122.195,
+      26.183,
+      108.184
+    ]
+  },
+  {
+    "name": "Summonwater Village Outskirts",
+    "region": "Limgrave",
+    "map": "m60_44_39_00",
+    "pos": [
+      122.75,
+      101.38,
+      -40.09
+    ]
+  },
+  {
+    "name": "Coastal Cave",
+    "region": "Limgrave",
+    "map": "m31_15_00_00",
+    "pos": [
+      45.829,
+      -9.368,
+      -18.675
+    ]
+  },
+  {
+    "name": "Murkwater Cave",
+    "region": "Limgrave",
+    "map": "m31_00_00_00",
+    "pos": [
+      42.481,
+      52.208,
+      53.965
+    ]
+  },
+  {
+    "name": "Highroad Cave",
+    "region": "Limgrave",
+    "map": "m31_17_00_00",
+    "pos": [
+      32.366,
+      90.785,
+      100.42
+    ]
+  },
+  {
+    "name": "Limgrave Tunnels",
+    "region": "Limgrave",
+    "map": "m32_01_00_00",
+    "pos": [
+      110.836,
+      33.605,
+      16.897
+    ]
+  },
+  {
+    "name": "Stormhill Shack",
+    "region": "Stormhill",
+    "map": "m60_41_38_00",
+    "pos": [
+      16.85,
+      204.07,
+      16.98
+    ]
+  },
+  {
+    "name": "Castleward Tunnel",
+    "region": "Stormhill",
+    "map": "m10_00_00_00",
+    "pos": [
+      36.37,
+      -11.28,
+      5.03
+    ]
+  },
+  {
+    "name": "Margit- the Fell Omen",
+    "region": "Stormhill",
+    "map": "m10_00_00_00",
+    "pos": [
+      -28.547,
+      -1.657,
+      -18.584
+    ]
+  },
+  {
+    "name": "Warmaster's Shack",
+    "region": "Stormhill",
+    "map": "m60_42_38_00",
+    "pos": [
+      8.252,
+      187.553,
+      99.255
+    ]
+  },
+  {
+    "name": "Saintsbridge",
+    "region": "Stormhill",
+    "map": "m60_43_39_00",
+    "pos": [
+      20.879,
+      156.638,
+      0.727
+    ]
+  },
+  {
+    "name": "Deathtouched Catacombs",
+    "region": "Stormhill",
+    "map": "m30_11_00_00",
+    "pos": [
+      -104.24,
+      187.49,
+      28.74
+    ]
+  },
+  {
+    "name": "Limgrave Tower Bridge",
+    "region": "Stormhill",
+    "map": "m34_10_00_00",
+    "pos": [
+      -62.046,
+      37.91,
+      131.872
+    ]
+  },
+  {
+    "name": "Divine Tower of Limgrave",
+    "region": "Stormhill",
+    "map": "m34_10_00_00",
+    "pos": [
+      932.087,
+      340.406,
+      604.246
+    ]
+  },
+  {
+    "name": "Castle Morne Rampart",
+    "region": "Weeping Peninsula",
+    "map": "m60_44_33_00",
+    "pos": [
+      81.25,
+      43.311,
+      -94.803
+    ]
+  },
+  {
+    "name": "Tombsward",
+    "region": "Weeping Peninsula",
+    "map": "m60_42_33_00",
+    "pos": [
+      77.189,
+      31.548,
+      -35.46
+    ]
+  },
+  {
+    "name": "South of the Lookout Tower",
+    "region": "Weeping Peninsula",
+    "map": "m60_44_33_00",
+    "pos": [
+      -21.75,
+      44.02,
+      83.04
+    ]
+  },
+  {
+    "name": "Ailing Village Outskirts",
+    "region": "Weeping Peninsula",
+    "map": "m60_44_33_00",
+    "pos": [
+      -67.414,
+      84.299,
+      74.498
+    ]
+  },
+  {
+    "name": "Beside the Crater-Pocked Glade",
+    "region": "Weeping Peninsula",
+    "map": "m60_45_33_00",
+    "pos": [
+      -66.139,
+      71.85,
+      59.458
+    ]
+  },
+  {
+    "name": "Fourth Church of Marika",
+    "region": "Weeping Peninsula",
+    "map": "m60_41_33_00",
+    "pos": [
+      53.729,
+      32.243,
+      65.608
+    ]
+  },
+  {
+    "name": "Bridge of Sacrifice",
+    "region": "Weeping Peninsula",
+    "map": "m60_44_34_00",
+    "pos": [
+      103.033,
+      42.565,
+      0.572
+    ]
+  },
+  {
+    "name": "Castle Morne Lift",
+    "region": "Weeping Peninsula",
+    "map": "m60_43_31_00",
+    "pos": [
+      104.4,
+      13.76,
+      -2.87
+    ]
+  },
+  {
+    "name": "Behind the Castle",
+    "region": "Weeping Peninsula",
+    "map": "m60_43_31_00",
+    "pos": [
+      38.31,
+      108.05,
+      -115.67
+    ]
+  },
+  {
+    "name": "Beside the Rampart Gaol",
+    "region": "Weeping Peninsula",
+    "map": "m60_43_31_00",
+    "pos": [
+      16.892,
+      11.25,
+      -143.52
+    ]
+  },
+  {
+    "name": "Morne Moangrave",
+    "region": "Weeping Peninsula",
+    "map": "m60_43_30_00",
+    "pos": [
+      -30.895,
+      0.182,
+      -13.339
+    ]
+  },
+  {
+    "name": "Earthbore Cave",
+    "region": "Weeping Peninsula",
+    "map": "m31_01_00_00",
+    "pos": [
+      -115.642,
+      -3.148,
+      -50.482
+    ]
+  },
+  {
+    "name": "Tombsward Cave",
+    "region": "Weeping Peninsula",
+    "map": "m31_02_00_00",
+    "pos": [
+      -147.604,
+      -4.279,
+      24.42
+    ]
+  },
+  {
+    "name": "Morne Tunnel",
+    "region": "Weeping Peninsula",
+    "map": "m32_00_00_00",
+    "pos": [
+      34.644,
+      -8.632,
+      -85.387
+    ]
+  },
+  {
+    "name": "Stormveil Main Gate",
+    "region": "Stormveil Castle",
+    "map": "m10_00_00_00",
+    "pos": [
+      -96.08,
+      21.406,
+      20.279
+    ]
+  },
+  {
+    "name": "Gateside Chamber",
+    "region": "Stormveil Castle",
+    "map": "m10_00_00_00",
+    "pos": [
+      -122.509,
+      30.053,
+      11.884
+    ]
+  },
+  {
+    "name": "Stormveil Cliffside",
+    "region": "Stormveil Castle",
+    "map": "m10_00_00_00",
+    "pos": [
+      -200.674,
+      30.436,
+      -16.525
+    ]
+  },
+  {
+    "name": "Rampart Tower",
+    "region": "Stormveil Castle",
+    "map": "m10_00_00_00",
+    "pos": [
+      -262.257,
+      98.447,
+      112.956
+    ]
+  },
+  {
+    "name": "Liftside Chamber",
+    "region": "Stormveil Castle",
+    "map": "m10_00_00_00",
+    "pos": [
+      -273.116,
+      71.559,
+      241.409
+    ]
+  },
+  {
+    "name": "Secluded Cell",
+    "region": "Stormveil Castle",
+    "map": "m10_00_00_00",
+    "pos": [
+      -189.739,
+      81.874,
+      315.083
+    ]
+  },
+  {
+    "name": "Godrick the Grafted",
+    "region": "Stormveil Castle",
+    "map": "m10_00_00_00",
+    "pos": [
+      -231.546,
+      73.761,
+      347.259
+    ]
+  },
+  {
+    "name": "Lake-Facing Cliffs",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_39_40_00",
+    "pos": [
+      16.164,
+      337.454,
+      -70.892
+    ]
+  },
+  {
+    "name": "Liurnia Lake Shore",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_38_40_00",
+    "pos": [
+      44.1,
+      238.15,
+      115.16
+    ]
+  },
+  {
+    "name": "Laskyar Ruins",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_38_41_00",
+    "pos": [
+      -79.992,
+      238.537,
+      75.026
+    ]
+  },
+  {
+    "name": "Scenic Isle",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_37_42_00",
+    "pos": [
+      -98.21,
+      249.63,
+      24.97
+    ]
+  },
+  {
+    "name": "Academy Gate Town",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_37_44_00",
+    "pos": [
+      -30.06,
+      237.57,
+      -97.82
+    ]
+  },
+  {
+    "name": "Liurnia Highway South",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_39_41_00",
+    "pos": [
+      36.55,
+      300.217,
+      -123.832
+    ]
+  },
+  {
+    "name": "Gate Town Bridge",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_38_43_00",
+    "pos": [
+      51.596,
+      257.795,
+      27.8
+    ]
+  },
+  {
+    "name": "Artist's Shack",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_38_45_00",
+    "pos": [
+      95.379,
+      318.405,
+      -115.331
+    ]
+  },
+  {
+    "name": "Eastern Liurnia Lake Shore",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_38_45_00",
+    "pos": [
+      -32.491,
+      237.858,
+      -20.369
+    ]
+  },
+  {
+    "name": "Ranni's Chamber",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_34_50_00",
+    "pos": [
+      -56.55,
+      511.621,
+      24.191
+    ]
+  },
+  {
+    "name": "Jarburg",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_39_44_00",
+    "pos": [
+      47.045,
+      221.176,
+      -59.046
+    ]
+  },
+  {
+    "name": "Eastern Tableland",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_38_46_00",
+    "pos": [
+      52.406,
+      290.766,
+      -49.387
+    ]
+  },
+  {
+    "name": "Church of Vows",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_37_46_00",
+    "pos": [
+      -9.907,
+      396.413,
+      23.022
+    ]
+  },
+  {
+    "name": "Ruined Labyrinth",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_38_47_00",
+    "pos": [
+      -103.051,
+      372.843,
+      -7.04
+    ]
+  },
+  {
+    "name": "Mausoleum Compound",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_37_48_00",
+    "pos": [
+      49.11,
+      393.806,
+      -123.501
+    ]
+  },
+  {
+    "name": "Slumbering Wolf's Shack",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_36_41_00",
+    "pos": [
+      139.289,
+      151.119,
+      -62.938
+    ]
+  },
+  {
+    "name": "Boilprawn Shack",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_36_43_00",
+    "pos": [
+      81.71,
+      237.19,
+      -60.06
+    ]
+  },
+  {
+    "name": "Fallen Ruins of the Lake",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_36_43_00",
+    "pos": [
+      -119.869,
+      242.761,
+      138.753
+    ]
+  },
+  {
+    "name": "Folly on the Lake",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_35_43_00",
+    "pos": [
+      26.439,
+      239.819,
+      -116.249
+    ]
+  },
+  {
+    "name": "Village of the Albinaurics",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_34_42_00",
+    "pos": [
+      50.239,
+      269.175,
+      -100.403
+    ]
+  },
+  {
+    "name": "Converted Tower",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_34_43_00",
+    "pos": [
+      -91.169,
+      263.213,
+      -97.284
+    ]
+  },
+  {
+    "name": "Revenger's Shack",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_33_44_00",
+    "pos": [
+      17.434,
+      256.913,
+      20.048
+    ]
+  },
+  {
+    "name": "Temple Quarter",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_34_44_00",
+    "pos": [
+      -41.797,
+      237.551,
+      123.147
+    ]
+  },
+  {
+    "name": "Crystalline Woods",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_34_46_00",
+    "pos": [
+      7.243,
+      237.364,
+      -69.707
+    ]
+  },
+  {
+    "name": "Foot of the Four Belfries",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_33_46_00",
+    "pos": [
+      -59.876,
+      261.115,
+      -64.605
+    ]
+  },
+  {
+    "name": "The Four Belfries",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_33_47_00",
+    "pos": [
+      63.373,
+      378.076,
+      -101.976
+    ]
+  },
+  {
+    "name": "Sorcerer's Isle",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_34_47_00",
+    "pos": [
+      76.72,
+      240.07,
+      45.37
+    ]
+  },
+  {
+    "name": "Gate Town North",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_36_45_00",
+    "pos": [
+      -63.601,
+      239.805,
+      111.31
+    ]
+  },
+  {
+    "name": "Northern Liurnia Lake Shore",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_34_48_00",
+    "pos": [
+      -52.58,
+      256.58,
+      13.38
+    ]
+  },
+  {
+    "name": "Road to the Manor",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_34_49_00",
+    "pos": [
+      52.06,
+      272.87,
+      -68.56
+    ]
+  },
+  {
+    "name": "Main Caria Manor Gate",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_35_50_00",
+    "pos": [
+      -17.49,
+      315.53,
+      -134.37
+    ]
+  },
+  {
+    "name": "Manor Upper Level",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_35_50_00",
+    "pos": [
+      102.201,
+      405.91,
+      -43.317
+    ]
+  },
+  {
+    "name": "Manor Lower Level",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_35_50_00",
+    "pos": [
+      -76.297,
+      350.015,
+      -36.48
+    ]
+  },
+  {
+    "name": "Royal Moongazing Grounds",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_35_50_00",
+    "pos": [
+      -31.9,
+      430.946,
+      100.499
+    ]
+  },
+  {
+    "name": "Ranni's Rise",
+    "region": "Liurnia of the Lakes",
+    "map": "m60_34_50_00",
+    "pos": [
+      -85.259,
+      476.003,
+      13.776
+    ]
+  },
+  {
+    "name": "Lakeside Crystal Cave",
+    "region": "Liurnia of the Lakes",
+    "map": "m31_05_00_00",
+    "pos": [
+      -116.136,
+      225.029,
+      -4.403
+    ]
+  },
+  {
+    "name": "Academy Crystal Cave",
+    "region": "Liurnia of the Lakes",
+    "map": "m31_06_00_00",
+    "pos": [
+      85.206,
+      230.122,
+      95.304
+    ]
+  },
+  {
+    "name": "Raya Lucaria Crystal Tunnel",
+    "region": "Liurnia of the Lakes",
+    "map": "m32_02_00_00",
+    "pos": [
+      -57.211,
+      206.548,
+      22.62
+    ]
+  },
+  {
+    "name": "Study Hall Entrance",
+    "region": "Liurnia of the Lakes",
+    "map": "m34_11_00_00",
+    "pos": [
+      -12.203,
+      -158.435,
+      69.269
+    ]
+  },
+  {
+    "name": "Liurnia Tower Bridge",
+    "region": "Liurnia of the Lakes",
+    "map": "m34_11_00_00",
+    "pos": [
+      53.291,
+      -5.501,
+      14.912
+    ]
+  },
+  {
+    "name": "Divine Tower of Liurnia",
+    "region": "Liurnia of the Lakes",
+    "map": "m34_11_00_00",
+    "pos": [
+      453.769,
+      287.897,
+      79.965
+    ]
+  },
+  {
+    "name": "Frenzied Flame Village Outskirts",
+    "region": "Bellum Highway",
+    "map": "m60_38_48_00",
+    "pos": [
+      48.462,
+      449.028,
+      71.041
+    ]
+  },
+  {
+    "name": "Church of Inhibition",
+    "region": "Bellum Highway",
+    "map": "m60_37_49_00",
+    "pos": [
+      76.258,
+      494.037,
+      -27.041
+    ]
+  },
+  {
+    "name": "Moonlight Altar",
+    "region": "Moonlight Altar",
+    "map": "m60_34_41_00",
+    "pos": [
+      6.784,
+      365.773,
+      79.86
+    ]
+  },
+  {
+    "name": "Cathedral of Manus Celes",
+    "region": "Moonlight Altar",
+    "map": "m60_35_42_00",
+    "pos": [
+      -14.07,
+      407.958,
+      -23.909
+    ]
+  },
+  {
+    "name": "Altar South",
+    "region": "Moonlight Altar",
+    "map": "m60_33_40_00",
+    "pos": [
+      28.95,
+      235.564,
+      50.291
+    ]
+  },
+  {
+    "name": "Schoolhouse Classroom",
+    "region": "Academy of Raya Lucaria",
+    "map": "m14_00_00_00",
+    "pos": [
+      134.237,
+      93.556,
+      -184.975
+    ]
+  },
+  {
+    "name": "Church of the Cuckoo",
+    "region": "Academy of Raya Lucaria",
+    "map": "m14_00_00_00",
+    "pos": [
+      -13.92,
+      62.0,
+      -95.64
+    ]
+  },
+  {
+    "name": "Debate Parlor",
+    "region": "Academy of Raya Lucaria",
+    "map": "m14_00_00_00",
+    "pos": [
+      154.793,
+      109.676,
+      -222.378
+    ]
+  },
+  {
+    "name": "Raya Lucaria Grand Library",
+    "region": "Academy of Raya Lucaria",
+    "map": "m14_00_00_00",
+    "pos": [
+      32.863,
+      153.616,
+      -20.344
+    ]
+  },
+  {
+    "name": "Abandoned Coffin",
+    "region": "Altus Plateau",
+    "map": "m60_37_51_00",
+    "pos": [
+      -46.07,
+      655.91,
+      -62.552
+    ]
+  },
+  {
+    "name": "Altus Highway Junction",
+    "region": "Altus Plateau",
+    "map": "m60_39_51_00",
+    "pos": [
+      92.636,
+      760.46,
+      -0.24
+    ]
+  },
+  {
+    "name": "Windmill Village",
+    "region": "Altus Plateau",
+    "map": "m60_41_54_00",
+    "pos": [
+      76.832,
+      887.299,
+      73.999
+    ]
+  },
+  {
+    "name": "Windmill Heights",
+    "region": "Altus Plateau",
+    "map": "m60_42_55_00",
+    "pos": [
+      -38.234,
+      968.42,
+      -36.015
+    ]
+  },
+  {
+    "name": "Road of Iniquity Side Path",
+    "region": "Altus Plateau",
+    "map": "m60_40_54_00",
+    "pos": [
+      66.429,
+      820.074,
+      113.113
+    ]
+  },
+  {
+    "name": "Rampartside Path",
+    "region": "Altus Plateau",
+    "map": "m60_41_52_00",
+    "pos": [
+      91.876,
+      904.241,
+      19.526
+    ]
+  },
+  {
+    "name": "Shaded Castle Ramparts",
+    "region": "Altus Plateau",
+    "map": "m60_39_54_00",
+    "pos": [
+      22.115,
+      724.51,
+      -47.537
+    ]
+  },
+  {
+    "name": "Shaded castle Inner Gate",
+    "region": "Altus Plateau",
+    "map": "m60_39_54_00",
+    "pos": [
+      -50.879,
+      734.733,
+      48.096
+    ]
+  },
+  {
+    "name": "Castellan's Hall",
+    "region": "Altus Plateau",
+    "map": "m60_39_54_00",
+    "pos": [
+      -47.024,
+      768.284,
+      56.353
+    ]
+  },
+  {
+    "name": "Unsightly Catacombs",
+    "region": "Altus Plateau",
+    "map": "m30_12_00_00",
+    "pos": [
+      -36.146,
+      648.115,
+      121.081
+    ]
+  },
+  {
+    "name": "Sainted Hero's Grave",
+    "region": "Altus Plateau",
+    "map": "m30_08_00_00",
+    "pos": [
+      26.044,
+      801.8,
+      -12.508
+    ]
+  },
+  {
+    "name": "Sage's Cave",
+    "region": "Altus Plateau",
+    "map": "m31_19_00_00",
+    "pos": [
+      124.986,
+      652.224,
+      -52.456
+    ]
+  },
+  {
+    "name": "Perfumer's Grotto",
+    "region": "Altus Plateau",
+    "map": "m31_18_00_00",
+    "pos": [
+      49.254,
+      837.314,
+      40.408
+    ]
+  },
+  {
+    "name": "Old Altus Tunnel",
+    "region": "Altus Plateau",
+    "map": "m32_04_00_00",
+    "pos": [
+      -195.976,
+      695.81,
+      -95.443
+    ]
+  },
+  {
+    "name": "Altus Tunnel",
+    "region": "Altus Plateau",
+    "map": "m32_05_00_00",
+    "pos": [
+      -50.739,
+      777.491,
+      12.874
+    ]
+  },
+  {
+    "name": "First Mt. Gelmir Campsite",
+    "region": "Mt. Gelmir",
+    "map": "m60_38_54_00",
+    "pos": [
+      28.188,
+      860.675,
+      -123.251
+    ]
+  },
+  {
+    "name": "Seethewater River",
+    "region": "Mt. Gelmir",
+    "map": "m60_37_52_00",
+    "pos": [
+      64.429,
+      792.204,
+      55.267
+    ]
+  },
+  {
+    "name": "Seethewater Terminus",
+    "region": "Mt. Gelmir",
+    "map": "m60_35_53_00",
+    "pos": [
+      126.246,
+      794.236,
+      80.353
+    ]
+  },
+  {
+    "name": "Primeval Sorcerer Azur",
+    "region": "Mt. Gelmir",
+    "map": "m60_37_53_00",
+    "pos": [
+      5.19,
+      904.234,
+      -54.768
+    ]
+  },
+  {
+    "name": "Wyndham Catacombs",
+    "region": "Mt. Gelmir",
+    "map": "m30_07_00_00",
+    "pos": [
+      -126.965,
+      830.316,
+      139.412
+    ]
+  },
+  {
+    "name": "Gelmir Hero's Grave",
+    "region": "Mt. Gelmir",
+    "map": "m30_09_00_00",
+    "pos": [
+      98.18,
+      769.493,
+      14.386
+    ]
+  },
+  {
+    "name": "Seethewater Cave",
+    "region": "Mt. Gelmir",
+    "map": "m31_07_00_00",
+    "pos": [
+      -24.854,
+      792.779,
+      165.753
+    ]
+  },
+  {
+    "name": "Outer Wall Phantom Tree",
+    "region": "Capital Outskirts",
+    "map": "m60_42_51_00",
+    "pos": [
+      -51.351,
+      849.937,
+      -44.334
+    ]
+  },
+  {
+    "name": "Minor Erdtree Church",
+    "region": "Capital Outskirts",
+    "map": "m60_43_50_00",
+    "pos": [
+      -116.504,
+      910.021,
+      -54.992
+    ]
+  },
+  {
+    "name": "Outer Wall Battleground",
+    "region": "Capital Outskirts",
+    "map": "m60_43_53_00",
+    "pos": [
+      -53.659,
+      949.094,
+      -78.081
+    ]
+  },
+  {
+    "name": "Hermit Merchant's Shack",
+    "region": "Capital Outskirts",
+    "map": "m60_43_53_00",
+    "pos": [
+      -3.152,
+      992.48,
+      10.575
+    ]
+  },
+  {
+    "name": "Capital Rampart",
+    "region": "Capital Outskirts",
+    "map": "m60_45_52_00",
+    "pos": [
+      -37.975,
+      1028.366,
+      -55.304
+    ]
+  },
+  {
+    "name": "Auriza Hero's Grave",
+    "region": "Capital Outskirts",
+    "map": "m30_10_00_00",
+    "pos": [
+      63.764,
+      835.541,
+      96.633
+    ]
+  },
+  {
+    "name": "Volcano Manor",
+    "region": "Volcano Manor",
+    "map": "m16_00_00_00",
+    "pos": [
+      40.879,
+      4.5,
+      -60.273
+    ]
+  },
+  {
+    "name": "Prison Town Church",
+    "region": "Volcano Manor",
+    "map": "m16_00_00_00",
+    "pos": [
+      -62.978,
+      -9.765,
+      -113.208
+    ]
+  },
+  {
+    "name": "Temple of Eiglay",
+    "region": "Volcano Manor",
+    "map": "m16_00_00_00",
+    "pos": [
+      54.92,
+      6.34,
+      -207.91
+    ]
+  },
+  {
+    "name": "Guest Hall",
+    "region": "Volcano Manor",
+    "map": "m16_00_00_00",
+    "pos": [
+      -131.448,
+      -44.149,
+      -213.88
+    ]
+  },
+  {
+    "name": "Audience Pathway",
+    "region": "Volcano Manor",
+    "map": "m16_00_00_00",
+    "pos": [
+      98.198,
+      -433.372,
+      -11.753
+    ]
+  },
+  {
+    "name": "Abductor Virgin",
+    "region": "Volcano Manor",
+    "map": "m16_00_00_00",
+    "pos": [
+      273.651,
+      -133.63,
+      -258.567
+    ]
+  },
+  {
+    "name": "Subterranean Inquisition Chamber",
+    "region": "Volcano Manor",
+    "map": "m16_00_00_00",
+    "pos": [
+      163.033,
+      -107.469,
+      -149.041
+    ]
+  },
+  {
+    "name": "Rykard- Lord of Blasphemy",
+    "region": "Volcano Manor",
+    "map": "m16_00_00_00",
+    "pos": [
+      93.684,
+      -439.84,
+      -116.081
+    ]
+  },
+  {
+    "name": "Erdtree Sanctuary",
+    "region": "Leyndell- Royal Capital",
+    "map": "m11_00_00_00",
+    "pos": [
+      -132.003,
+      30.514,
+      -386.503
+    ]
+  },
+  {
+    "name": "East Capital Rampart",
+    "region": "Leyndell- Royal Capital",
+    "map": "m11_00_00_00",
+    "pos": [
+      -33.039,
+      7.433,
+      -80.51
+    ]
+  },
+  {
+    "name": "Lower Capital Church",
+    "region": "Leyndell- Royal Capital",
+    "map": "m11_00_00_00",
+    "pos": [
+      -220.183,
+      -65.001,
+      -220.522
+    ]
+  },
+  {
+    "name": "Avenue Balcony",
+    "region": "Leyndell- Royal Capital",
+    "map": "m11_00_00_00",
+    "pos": [
+      -180.353,
+      -50.204,
+      -185.536
+    ]
+  },
+  {
+    "name": "West Capital Rampart",
+    "region": "Leyndell- Royal Capital",
+    "map": "m11_00_00_00",
+    "pos": [
+      -216.533,
+      -12.509,
+      -260.108
+    ]
+  },
+  {
+    "name": "Queen's Bedchamber",
+    "region": "Leyndell- Royal Capital",
+    "map": "m11_00_00_00",
+    "pos": [
+      -55.114,
+      47.007,
+      -307.158
+    ]
+  },
+  {
+    "name": "Fortified Manor- First Floor",
+    "region": "Leyndell- Royal Capital",
+    "map": "m11_00_00_00",
+    "pos": [
+      -319.98,
+      -33.13,
+      -270.49
+    ]
+  },
+  {
+    "name": "Divine Bridge",
+    "region": "Leyndell- Royal Capital",
+    "map": "m11_00_00_00",
+    "pos": [
+      -426.015,
+      28.616,
+      -294.322
+    ]
+  },
+  {
+    "name": "Elden Throne",
+    "region": "Leyndell- Royal Capital",
+    "map": "m11_00_00_00",
+    "pos": [
+      37.253,
+      64.606,
+      -416.03
+    ]
+  },
+  {
+    "name": "Underground Roadside",
+    "region": "Subterranean Shunning-Grounds",
+    "map": "m35_00_00_00",
+    "pos": [
+      -147.442,
+      -98.04,
+      -165.975
+    ]
+  },
+  {
+    "name": "Forsaken Depths",
+    "region": "Subterranean Shunning-Grounds",
+    "map": "m35_00_00_00",
+    "pos": [
+      -49.381,
+      -278.756,
+      -152.096
+    ]
+  },
+  {
+    "name": "Leyndell Catacombs",
+    "region": "Subterranean Shunning-Grounds",
+    "map": "m35_00_00_00",
+    "pos": [
+      -138.835,
+      -144.24,
+      -242.308
+    ]
+  },
+  {
+    "name": "Frenzied Flame Proscription",
+    "region": "Subterranean Shunning-Grounds",
+    "map": "m35_00_00_00",
+    "pos": [
+      126.051,
+      -408.035,
+      -63.331
+    ]
+  },
+  {
+    "name": "Cathedral of the Forsaken",
+    "region": "Subterranean Shunning-Grounds",
+    "map": "m35_00_00_00",
+    "pos": [
+      74.374,
+      -298.035,
+      -80.598
+    ]
+  },
+  {
+    "name": "East Capital Rampart",
+    "region": "Leyndell- Ashen Capital",
+    "map": "m11_05_00_00",
+    "pos": [
+      -33.039,
+      7.426,
+      -80.515
+    ]
+  },
+  {
+    "name": "Leyndell- Capital of Ash",
+    "region": "Leyndell- Ashen Capital",
+    "map": "m11_05_00_00",
+    "pos": [
+      -131.49,
+      -31.6,
+      -127.44
+    ]
+  },
+  {
+    "name": "Erdtree Sanctuary",
+    "region": "Leyndell- Ashen Capital",
+    "map": "m11_05_00_00",
+    "pos": [
+      -131.97,
+      31.09,
+      -386.47
+    ]
+  },
+  {
+    "name": "Queen's Bedchamber",
+    "region": "Leyndell- Ashen Capital",
+    "map": "m11_05_00_00",
+    "pos": [
+      -54.79,
+      47.7,
+      -306.48
+    ]
+  },
+  {
+    "name": "Divine Bridge",
+    "region": "Leyndell- Ashen Capital",
+    "map": "m11_05_00_00",
+    "pos": [
+      -425.8,
+      29.092,
+      -294.161
+    ]
+  },
+  {
+    "name": "Elden Throne",
+    "region": "Leyndell- Ashen Capital",
+    "map": "m11_05_00_00",
+    "pos": [
+      37.29,
+      64.963,
+      -416.07
+    ]
+  },
+  {
+    "name": "Fractured Marika",
+    "region": "Stone Platform",
+    "map": "m19_00_00_00",
+    "pos": [
+      181.24,
+      102.292,
+      -607.13
+    ]
+  },
+  {
+    "name": "Smoldering Church",
+    "region": "Caelid",
+    "map": "m60_46_40_00",
+    "pos": [
+      -76.928,
+      151.152,
+      27.59
+    ]
+  },
+  {
+    "name": "Rotview Balcony",
+    "region": "Caelid",
+    "map": "m60_46_40_00",
+    "pos": [
+      105.374,
+      170.507,
+      -65.189
+    ]
+  },
+  {
+    "name": "Fort Gael North",
+    "region": "Caelid",
+    "map": "m60_47_39_00",
+    "pos": [
+      -127.308,
+      122.078,
+      -82.075
+    ]
+  },
+  {
+    "name": "Smoldering Wall",
+    "region": "Caelid",
+    "map": "m60_48_39_00",
+    "pos": [
+      -87.891,
+      130.442,
+      0.888
+    ]
+  },
+  {
+    "name": "Caelid Highway South",
+    "region": "Caelid",
+    "map": "m60_48_37_00",
+    "pos": [
+      -118.841,
+      114.36,
+      39.757
+    ]
+  },
+  {
+    "name": "Cathedral of Dragon Communion",
+    "region": "Caelid",
+    "map": "m60_48_36_00",
+    "pos": [
+      38.526,
+      126.588,
+      99.692
+    ]
+  },
+  {
+    "name": "Southern Aeonia Swamp Bank",
+    "region": "Caelid",
+    "map": "m60_49_37_00",
+    "pos": [
+      2.497,
+      88.317,
+      62.237
+    ]
+  },
+  {
+    "name": "Sellia Backstreets",
+    "region": "Caelid",
+    "map": "m60_49_39_00",
+    "pos": [
+      128.496,
+      98.855,
+      54.987
+    ]
+  },
+  {
+    "name": "Sellia Under-Stair",
+    "region": "Caelid",
+    "map": "m60_49_39_00",
+    "pos": [
+      99.477,
+      65.491,
+      -31.725
+    ]
+  },
+  {
+    "name": "Chair-Crypt of Sellia",
+    "region": "Caelid",
+    "map": "m60_49_39_00",
+    "pos": [
+      96.982,
+      83.36,
+      77.586
+    ]
+  },
+  {
+    "name": "Church of the Plague",
+    "region": "Caelid",
+    "map": "m60_50_38_00",
+    "pos": [
+      19.859,
+      160.847,
+      126.976
+    ]
+  },
+  {
+    "name": "Impassable Greatbridge",
+    "region": "Caelid",
+    "map": "m60_50_36_00",
+    "pos": [
+      -68.313,
+      38.726,
+      -82.762
+    ]
+  },
+  {
+    "name": "Chamber Outside the Plaza",
+    "region": "Caelid",
+    "map": "m60_51_36_00",
+    "pos": [
+      93.126,
+      90.26,
+      -40.192
+    ]
+  },
+  {
+    "name": "Redmane Castle Plaza",
+    "region": "Caelid",
+    "map": "m60_51_36_00",
+    "pos": [
+      81.61,
+      91.321,
+      18.926
+    ]
+  },
+  {
+    "name": "Starscourge Radahn",
+    "region": "Caelid",
+    "map": "m60_52_38_00",
+    "pos": [
+      -43.537,
+      34.287,
+      -41.886
+    ]
+  },
+  {
+    "name": "Abandoned Cave",
+    "region": "Caelid",
+    "map": "m31_20_00_00",
+    "pos": [
+      169.237,
+      116.112,
+      39.168
+    ]
+  },
+  {
+    "name": "Gaol Cave",
+    "region": "Caelid",
+    "map": "m31_21_00_00",
+    "pos": [
+      -76.364,
+      79.68,
+      67.348
+    ]
+  },
+  {
+    "name": "Gael Tunnel",
+    "region": "Caelid",
+    "map": "m32_07_00_00",
+    "pos": [
+      58.687,
+      106.28,
+      90.183
+    ]
+  },
+  {
+    "name": "Rear Gael Tunnel Entrance",
+    "region": "Caelid",
+    "map": "m32_07_00_00",
+    "pos": [
+      -34.201,
+      90.139,
+      123.054
+    ]
+  },
+  {
+    "name": "Sellia Crystal Tunnel",
+    "region": "Caelid",
+    "map": "m32_08_00_00",
+    "pos": [
+      13.088,
+      86.247,
+      143.047
+    ]
+  },
+  {
+    "name": "Aeonia Swamp Shore",
+    "region": "Swamp of Aeonia",
+    "map": "m60_48_38_00",
+    "pos": [
+      -2.021,
+      71.809,
+      -32.273
+    ]
+  },
+  {
+    "name": "Astray from Caelid Highway North",
+    "region": "Swamp of Aeonia",
+    "map": "m60_48_38_00",
+    "pos": [
+      -104.238,
+      97.672,
+      22.246
+    ]
+  },
+  {
+    "name": "Heart of Aeonia",
+    "region": "Swamp of Aeonia",
+    "map": "m60_49_38_00",
+    "pos": [
+      -25.194,
+      65.845,
+      46.763
+    ]
+  },
+  {
+    "name": "Inner Aeonia",
+    "region": "Swamp of Aeonia",
+    "map": "m60_49_38_00",
+    "pos": [
+      -58.456,
+      64.295,
+      115.306
+    ]
+  },
+  {
+    "name": "Fort Faroth",
+    "region": "Greyoll's Dragonbarrow",
+    "map": "m60_51_39_00",
+    "pos": [
+      -79.373,
+      257.024,
+      123.388
+    ]
+  },
+  {
+    "name": "Dragonbarrow Fork",
+    "region": "Greyoll's Dragonbarrow",
+    "map": "m60_50_40_00",
+    "pos": [
+      76.043,
+      154.892,
+      124.148
+    ]
+  },
+  {
+    "name": "Lenne's Rise",
+    "region": "Greyoll's Dragonbarrow",
+    "map": "m60_52_41_00",
+    "pos": [
+      23.463,
+      219.012,
+      6.632
+    ]
+  },
+  {
+    "name": "Farum Greatbridge",
+    "region": "Greyoll's Dragonbarrow",
+    "map": "m60_52_42_00",
+    "pos": [
+      -108.623,
+      251.812,
+      26.078
+    ]
+  },
+  {
+    "name": "Bestial Sanctum",
+    "region": "Greyoll's Dragonbarrow",
+    "map": "m60_51_43_00",
+    "pos": [
+      -47.142,
+      345.355,
+      15.592
+    ]
+  },
+  {
+    "name": "Divine Tower of Caelid: Center",
+    "region": "Greyoll's Dragonbarrow",
+    "map": "m34_13_00_00",
+    "pos": [
+      75.945,
+      258.815,
+      -7.197
+    ]
+  },
+  {
+    "name": "Divine Tower of Caelid: Basement",
+    "region": "Greyoll's Dragonbarrow",
+    "map": "m34_13_00_00",
+    "pos": [
+      87.685,
+      46.815,
+      -24.191
+    ]
+  },
+  {
+    "name": "Isolated Divine Tower",
+    "region": "Greyoll's Dragonbarrow",
+    "map": "m34_15_00_00",
+    "pos": [
+      -5.07,
+      290.95,
+      -26.557
+    ]
+  },
+  {
+    "name": "Forbidden Lands",
+    "region": "Forbidden Lands",
+    "map": "m60_47_51_00",
+    "pos": [
+      -4.636,
+      998.686,
+      -24.16
+    ]
+  },
+  {
+    "name": "Grand Lift of Rold",
+    "region": "Forbidden Lands",
+    "map": "m60_49_53_00",
+    "pos": [
+      -8.041,
+      1062.506,
+      -100.126
+    ]
+  },
+  {
+    "name": "Hidden Path to the Haligtree",
+    "region": "Forbidden Lands",
+    "map": "m30_20_00_00",
+    "pos": [
+      -104.888,
+      1333.608,
+      -139.249
+    ]
+  },
+  {
+    "name": "Divine Tower of East Altus: Gate",
+    "region": "Forbidden Lands",
+    "map": "m34_14_00_00",
+    "pos": [
+      602.673,
+      26.015,
+      -489.579
+    ]
+  },
+  {
+    "name": "Divine Tower of East Altus",
+    "region": "Forbidden Lands",
+    "map": "m34_14_00_00",
+    "pos": [
+      625.05,
+      330.236,
+      -549.952
+    ]
+  },
+  {
+    "name": "Zamor Ruins",
+    "region": "Mountaintops of the Giants",
+    "map": "m60_49_53_00",
+    "pos": [
+      78.933,
+      1558.769,
+      100.957
+    ]
+  },
+  {
+    "name": "Ancient Snow Valley Ruins",
+    "region": "Mountaintops of the Giants",
+    "map": "m60_51_56_00",
+    "pos": [
+      -2.856,
+      1610.643,
+      -43.147
+    ]
+  },
+  {
+    "name": "Freezing Lake",
+    "region": "Mountaintops of the Giants",
+    "map": "m60_52_57_00",
+    "pos": [
+      78.253,
+      1625.176,
+      79.161
+    ]
+  },
+  {
+    "name": "First Church of Marika",
+    "region": "Mountaintops of the Giants",
+    "map": "m60_54_55_00",
+    "pos": [
+      -31.276,
+      1624.225,
+      74.389
+    ]
+  },
+  {
+    "name": "Whiteridge Road",
+    "region": "Mountaintops of the Giants",
+    "map": "m60_52_56_00",
+    "pos": [
+      42.354,
+      1666.625,
+      -126.105
+    ]
+  },
+  {
+    "name": "Snow Valley Ruins Overlook",
+    "region": "Mountaintops of the Giants",
+    "map": "m60_51_57_00",
+    "pos": [
+      121.398,
+      1670.753,
+      -39.361
+    ]
+  },
+  {
+    "name": "Castle Sol Main Gate",
+    "region": "Mountaintops of the Giants",
+    "map": "m60_51_57_00",
+    "pos": [
+      -15.989,
+      1595.956,
+      59.943
+    ]
+  },
+  {
+    "name": "Church of the Eclipse",
+    "region": "Mountaintops of the Giants",
+    "map": "m60_51_57_00",
+    "pos": [
+      73.151,
+      1615.78,
+      114.25
+    ]
+  },
+  {
+    "name": "Castle Sol Rooftop",
+    "region": "Mountaintops of the Giants",
+    "map": "m60_51_57_00",
+    "pos": [
+      82.503,
+      1631.69,
+      197.391
+    ]
+  },
+  {
+    "name": "Spiritcaller's Cave",
+    "region": "Mountaintops of the Giants",
+    "map": "m31_22_00_00",
+    "pos": [
+      -39.553,
+      1616.652,
+      83.381
+    ]
+  },
+  {
+    "name": "Giant's Gravepost",
+    "region": "Flame Peak",
+    "map": "m60_52_54_00",
+    "pos": [
+      -53.676,
+      1706.016,
+      66.82
+    ]
+  },
+  {
+    "name": "Church of Repose",
+    "region": "Flame Peak",
+    "map": "m60_51_53_00",
+    "pos": [
+      -50.855,
+      1802.126,
+      -65.247
+    ]
+  },
+  {
+    "name": "Foot of the Forge",
+    "region": "Flame Peak",
+    "map": "m60_52_53_00",
+    "pos": [
+      -79.18,
+      1802.3,
+      -46.093
+    ]
+  },
+  {
+    "name": "Fire Giant",
+    "region": "Flame Peak",
+    "map": "m60_53_52_00",
+    "pos": [
+      -84.397,
+      1878.15,
+      26.103
+    ]
+  },
+  {
+    "name": "Forge of the Giants",
+    "region": "Flame Peak",
+    "map": "m60_54_53_00",
+    "pos": [
+      -21.77,
+      1968.97,
+      -21.11
+    ]
+  },
+  {
+    "name": "Consecrated Snowfield",
+    "region": "Consecrated Snowfield",
+    "map": "m60_49_54_00",
+    "pos": [
+      -97.72,
+      1320.561,
+      -3.737
+    ]
+  },
+  {
+    "name": "Inner Consecrated Snowfield",
+    "region": "Consecrated Snowfield",
+    "map": "m60_49_55_00",
+    "pos": [
+      -104.472,
+      1266.412,
+      105.828
+    ]
+  },
+  {
+    "name": "Ordina- Liturgical Town",
+    "region": "Consecrated Snowfield",
+    "map": "m60_48_57_00",
+    "pos": [
+      30.62,
+      1285.376,
+      -35.536
+    ]
+  },
+  {
+    "name": "Apostate Derelict",
+    "region": "Consecrated Snowfield",
+    "map": "m60_47_58_00",
+    "pos": [
+      50.914,
+      1290.097,
+      -32.296
+    ]
+  },
+  {
+    "name": "Yelough Anix Tunnel",
+    "region": "Consecrated Snowfield",
+    "map": "m32_11_00_00",
+    "pos": [
+      43.615,
+      1222.323,
+      -16.908
+    ]
+  },
+  {
+    "name": "Haligtree Canopy",
+    "region": "Miquella's Haligtree",
+    "map": "m15_00_00_00",
+    "pos": [
+      -0.491,
+      618.118,
+      42.861
+    ]
+  },
+  {
+    "name": "Haligtree Town",
+    "region": "Miquella's Haligtree",
+    "map": "m15_00_00_00",
+    "pos": [
+      63.541,
+      501.508,
+      231.444
+    ]
+  },
+  {
+    "name": "Haligtree Town Plaza",
+    "region": "Miquella's Haligtree",
+    "map": "m15_00_00_00",
+    "pos": [
+      -1.329,
+      475.772,
+      295.003
+    ]
+  },
+  {
+    "name": "Haligtree Promenade",
+    "region": "Miquella's Haligtree",
+    "map": "m15_00_00_00",
+    "pos": [
+      175.945,
+      431.748,
+      297.9
+    ]
+  },
+  {
+    "name": "Prayer Room",
+    "region": "Elphael- Brace of the Haligtree",
+    "map": "m15_00_00_00",
+    "pos": [
+      77.195,
+      247.001,
+      432.049
+    ]
+  },
+  {
+    "name": "Elphael Inner Wall",
+    "region": "Elphael- Brace of the Haligtree",
+    "map": "m15_00_00_00",
+    "pos": [
+      -28.82,
+      211.44,
+      596.6
+    ]
+  },
+  {
+    "name": "Drainage Channel",
+    "region": "Elphael- Brace of the Haligtree",
+    "map": "m15_00_00_00",
+    "pos": [
+      121.88,
+      170.4,
+      483.544
+    ]
+  },
+  {
+    "name": "Haligtree Roots",
+    "region": "Elphael- Brace of the Haligtree",
+    "map": "m15_00_00_00",
+    "pos": [
+      88.93,
+      60.8,
+      549.13
+    ]
+  },
+  {
+    "name": "Malenia- Goddess of Rot",
+    "region": "Elphael- Brace of the Haligtree",
+    "map": "m15_00_00_00",
+    "pos": [
+      -21.34,
+      51.57,
+      487.89
+    ]
+  },
+  {
+    "name": "Ainsel River Well Depths",
+    "region": "Ainsel River",
+    "map": "m12_01_00_00",
+    "pos": [
+      400.687,
+      -145.51,
+      -103.113
+    ]
+  },
+  {
+    "name": "Ainsel River Sluice Gate",
+    "region": "Ainsel River",
+    "map": "m12_01_00_00",
+    "pos": [
+      207.072,
+      -170.071,
+      -204.247
+    ]
+  },
+  {
+    "name": "Ainsel River Downstream",
+    "region": "Ainsel River",
+    "map": "m12_01_00_00",
+    "pos": [
+      -18.596,
+      -209.845,
+      -107.289
+    ]
+  },
+  {
+    "name": "Dragonkin Soldier of Nokstella",
+    "region": "Ainsel River",
+    "map": "m12_01_00_00",
+    "pos": [
+      -113.845,
+      -222.997,
+      118.08
+    ]
+  },
+  {
+    "name": "Ainsel River Main",
+    "region": "Ainsel River Main",
+    "map": "m12_01_00_00",
+    "pos": [
+      333.502,
+      -78.605,
+      269.242
+    ]
+  },
+  {
+    "name": "Nokstella- Eternal City",
+    "region": "Ainsel River Main",
+    "map": "m12_01_00_00",
+    "pos": [
+      29.589,
+      -160.289,
+      76.524
+    ]
+  },
+  {
+    "name": "Nokstella Waterfall Basin",
+    "region": "Ainsel River Main",
+    "map": "m12_01_00_00",
+    "pos": [
+      -243.44,
+      -280.284,
+      152.997
+    ]
+  },
+  {
+    "name": "Lake of Rot Shoreside",
+    "region": "Lake of Rot",
+    "map": "m12_01_00_00",
+    "pos": [
+      -303.526,
+      -307.606,
+      -60.164
+    ]
+  },
+  {
+    "name": "Grand Cloister",
+    "region": "Lake of Rot",
+    "map": "m12_01_00_00",
+    "pos": [
+      -411.549,
+      -329.253,
+      -525.689
+    ]
+  },
+  {
+    "name": "Mimic Tear",
+    "region": "Nokron- Eternal City",
+    "map": "m12_02_00_00",
+    "pos": [
+      1016.052,
+      -616.458,
+      1153.374
+    ]
+  },
+  {
+    "name": "Ancestral Woods",
+    "region": "Nokron- Eternal City",
+    "map": "m12_02_00_00",
+    "pos": [
+      1016.445,
+      -604.917,
+      1462.896
+    ]
+  },
+  {
+    "name": "Night's Sacred Ground",
+    "region": "Nokron- Eternal City",
+    "map": "m12_02_00_00",
+    "pos": [
+      952.9,
+      -670.895,
+      1296.399
+    ]
+  },
+  {
+    "name": "Aqueduct-Facing Cliffs",
+    "region": "Nokron- Eternal City",
+    "map": "m12_02_00_00",
+    "pos": [
+      1173.188,
+      -611.466,
+      1757.679
+    ]
+  },
+  {
+    "name": "Great Waterfall Basin",
+    "region": "Nokron- Eternal City",
+    "map": "m12_02_00_00",
+    "pos": [
+      1184.54,
+      -618.949,
+      1909.859
+    ]
+  },
+  {
+    "name": "Siofra River Bank",
+    "region": "Siofra River",
+    "map": "m12_02_00_00",
+    "pos": [
+      1098.26,
+      -822.957,
+      1266.802
+    ]
+  },
+  {
+    "name": "Worshippers' Woods",
+    "region": "Siofra River",
+    "map": "m12_02_00_00",
+    "pos": [
+      1437.539,
+      -815.983,
+      1519.223
+    ]
+  },
+  {
+    "name": "Below the Well",
+    "region": "Siofra River",
+    "map": "m12_02_00_00",
+    "pos": [
+      1518.224,
+      -770.543,
+      1867.396
+    ]
+  },
+  {
+    "name": "Palace Approach Ledge-Road",
+    "region": "Mohgwyn Palace",
+    "map": "m12_05_00_00",
+    "pos": [
+      1899.102,
+      -599.832,
+      1115.66
+    ]
+  },
+  {
+    "name": "Dynasty Mausoleum Entrance",
+    "region": "Mohgwyn Palace",
+    "map": "m12_05_00_00",
+    "pos": [
+      1698.214,
+      -611.338,
+      1290.173
+    ]
+  },
+  {
+    "name": "Dynasty Mausoleum Midpoint",
+    "region": "Mohgwyn Palace",
+    "map": "m12_05_00_00",
+    "pos": [
+      1637.157,
+      -562.176,
+      1248.805
+    ]
+  },
+  {
+    "name": "Cocoon of the Empyrean",
+    "region": "Mohgwyn Palace",
+    "map": "m12_05_00_00",
+    "pos": [
+      1532.218,
+      -500.495,
+      1243.798
+    ]
+  },
+  {
+    "name": "Root-Facing Cliffs",
+    "region": "Deeproot Depths",
+    "map": "m12_03_00_00",
+    "pos": [
+      -184.946,
+      273.403,
+      -517.582
+    ]
+  },
+  {
+    "name": "Great Waterfall Crest",
+    "region": "Deeproot Depths",
+    "map": "m12_03_00_00",
+    "pos": [
+      -163.861,
+      92.42,
+      -624.793
+    ]
+  },
+  {
+    "name": "Deeproot Depths",
+    "region": "Deeproot Depths",
+    "map": "m12_03_00_00",
+    "pos": [
+      -598.37,
+      98.654,
+      -609.922
+    ]
+  },
+  {
+    "name": "The Nameless Eternal City",
+    "region": "Deeproot Depths",
+    "map": "m12_03_00_00",
+    "pos": [
+      -689.665,
+      92.784,
+      -409.819
+    ]
+  },
+  {
+    "name": "Across the Roots",
+    "region": "Deeproot Depths",
+    "map": "m12_03_00_00",
+    "pos": [
+      -469.23,
+      150.119,
+      -351.101
+    ]
+  },
+  {
+    "name": "Prince of Death's Throne",
+    "region": "Deeproot Depths",
+    "map": "m12_03_00_00",
+    "pos": [
+      -379.07,
+      150.072,
+      -201.848
+    ]
+  },
+  {
+    "name": "Crumbling Beast Grave",
+    "region": "Crumbling Farum Azula",
+    "map": "m13_00_00_00",
+    "pos": [
+      116.664,
+      53.449,
+      161.065
+    ]
+  },
+  {
+    "name": "Crumbling Beast Grave Depths",
+    "region": "Crumbling Farum Azula",
+    "map": "m13_00_00_00",
+    "pos": [
+      -92.942,
+      46.915,
+      210.898
+    ]
+  },
+  {
+    "name": "Tempest-Facing Balcony",
+    "region": "Crumbling Farum Azula",
+    "map": "m13_00_00_00",
+    "pos": [
+      -88.161,
+      35.873,
+      282.611
+    ]
+  },
+  {
+    "name": "Dragon Temple",
+    "region": "Crumbling Farum Azula",
+    "map": "m13_00_00_00",
+    "pos": [
+      -75.406,
+      -20.457,
+      404.674
+    ]
+  },
+  {
+    "name": "Dragon Temple Transept",
+    "region": "Crumbling Farum Azula",
+    "map": "m13_00_00_00",
+    "pos": [
+      30.401,
+      -46.495,
+      361.792
+    ]
+  },
+  {
+    "name": "Dragon Temple Altar",
+    "region": "Crumbling Farum Azula",
+    "map": "m13_00_00_00",
+    "pos": [
+      13.728,
+      -39.794,
+      411.533
+    ]
+  },
+  {
+    "name": "Dragon Temple Lift",
+    "region": "Crumbling Farum Azula",
+    "map": "m13_00_00_00",
+    "pos": [
+      -73.6,
+      -1.474,
+      498.83
+    ]
+  },
+  {
+    "name": "Dragon Temple Rooftop",
+    "region": "Crumbling Farum Azula",
+    "map": "m13_00_00_00",
+    "pos": [
+      83.983,
+      -86.55,
+      608.5
+    ]
+  },
+  {
+    "name": "Beside the Great Bridge",
+    "region": "Crumbling Farum Azula",
+    "map": "m13_00_00_00",
+    "pos": [
+      64.068,
+      -74.273,
+      497.517
+    ]
+  },
+  {
+    "name": "Maliketh- the Black Blade",
+    "region": "Crumbling Farum Azula",
+    "map": "m13_00_00_00",
+    "pos": [
+      224.895,
+      -33.2,
+      365.668
+    ]
+  },
+  {
+    "name": "Dragonlord Placidusax",
+    "region": "Crumbling Farum Azula",
+    "map": "m13_00_00_00",
+    "pos": [
+      14.938,
+      1009.111,
+      330.489
+    ]
+  },
+  {
+    "name": "Gravesite Plain",
+    "region": "Gravesite Plain",
+    "map": "m61_46_40_00",
+    "pos": [
+      61.56,
+      340.39,
+      34.086
+    ]
+  },
+  {
+    "name": "Greatbridge- North",
+    "region": "Gravesite Plain",
+    "map": "m61_46_44_00",
+    "pos": [
+      -48.737,
+      267.48,
+      -113.011
+    ]
+  },
+  {
+    "name": "Main Gate Cross",
+    "region": "Gravesite Plain",
+    "map": "m61_45_42_00",
+    "pos": [
+      -98.842,
+      391.726,
+      100.498
+    ]
+  },
+  {
+    "name": "Cliffroad Terminus",
+    "region": "Gravesite Plain",
+    "map": "m61_45_41_00",
+    "pos": [
+      -8.01,
+      392.635,
+      55.91
+    ]
+  },
+  {
+    "name": "Fog Rift Catacombs",
+    "region": "Gravesite Plain",
+    "map": "m40_00_00_00",
+    "pos": [
+      -92.017,
+      218.326,
+      -28.71
+    ]
+  },
+  {
+    "name": "Belurat Gaol",
+    "region": "Gravesite Plain",
+    "map": "m41_00_00_00",
+    "pos": [
+      -153.77,
+      239.23,
+      -73.09
+    ]
+  },
+  {
+    "name": "Castle-Lord's Chamber",
+    "region": "Castle Ensis",
+    "map": "m61_48_44_00",
+    "pos": [
+      -34.676,
+      423.515,
+      4.089
+    ]
+  },
+  {
+    "name": "Ensis Moongazing Grounds",
+    "region": "Castle Ensis",
+    "map": "m61_48_44_00",
+    "pos": [
+      -56.21,
+      426.515,
+      40.383
+    ]
+  },
+  {
+    "name": "Cerulean Coast",
+    "region": "Cerulean Coast",
+    "map": "m61_48_39_00",
+    "pos": [
+      -98.708,
+      49.959,
+      -40.892
+    ]
+  },
+  {
+    "name": "Cerulean Coast West",
+    "region": "Cerulean Coast",
+    "map": "m61_46_39_00",
+    "pos": [
+      -42.789,
+      2.902,
+      -96.347
+    ]
+  },
+  {
+    "name": "Cerulean Coast Cross",
+    "region": "Cerulean Coast",
+    "map": "m61_48_37_00",
+    "pos": [
+      36.165,
+      60.588,
+      -93.231
+    ]
+  },
+  {
+    "name": "Finger Ruins of Rhia",
+    "region": "Cerulean Coast",
+    "map": "m61_50_38_00",
+    "pos": [
+      -5.423,
+      34.464,
+      51.325
+    ]
+  },
+  {
+    "name": "Charo's Hidden Grave",
+    "region": "Charo's Hidden Grave",
+    "map": "m61_48_39_00",
+    "pos": [
+      -87.575,
+      93.443,
+      -41.021
+    ]
+  },
+  {
+    "name": "Stone Coffin Fissure",
+    "region": "Stone Coffin Fissure",
+    "map": "m22_00_00_00",
+    "pos": [
+      -397.9,
+      304.447,
+      12.62
+    ]
+  },
+  {
+    "name": "Fissure Cross",
+    "region": "Stone Coffin Fissure",
+    "map": "m22_00_00_00",
+    "pos": [
+      -248.369,
+      215.828,
+      -28.811
+    ]
+  },
+  {
+    "name": "Fissure Waypoint",
+    "region": "Stone Coffin Fissure",
+    "map": "m22_00_00_00",
+    "pos": [
+      -190.27,
+      175.75,
+      255.97
+    ]
+  },
+  {
+    "name": "Fissure Depths",
+    "region": "Stone Coffin Fissure",
+    "map": "m22_00_00_00",
+    "pos": [
+      -12.124,
+      217.6,
+      230.353
+    ]
+  },
+  {
+    "name": "Garden of Deep Purple",
+    "region": "Stone Coffin Fissure",
+    "map": "m22_00_00_00",
+    "pos": [
+      -115.22,
+      -294.574,
+      70.77
+    ]
+  },
+  {
+    "name": "Grand Altar of Dragon Communion",
+    "region": "Foot of the Jagged Peak",
+    "map": "m61_49_39_00",
+    "pos": [
+      92.334,
+      78.648,
+      -95.226
+    ]
+  },
+  {
+    "name": "Foot of the Jagged Peak",
+    "region": "Foot of the Jagged Peak",
+    "map": "m61_52_40_00",
+    "pos": [
+      -183.318,
+      256.507,
+      69.777
+    ]
+  },
+  {
+    "name": "Jagged Peak Mountainside",
+    "region": "Jagged Peak",
+    "map": "m61_53_39_00",
+    "pos": [
+      248.434,
+      647.234,
+      300.692
+    ]
+  },
+  {
+    "name": "Jagged Peak Summit",
+    "region": "Jagged Peak",
+    "map": "m61_54_39_00",
+    "pos": [
+      43.541,
+      955.8,
+      99.803
+    ]
+  },
+  {
+    "name": "Rest of the Dread Dragon",
+    "region": "Jagged Peak",
+    "map": "m61_55_39_00",
+    "pos": [
+      -121.996,
+      954.249,
+      12.102
+    ]
+  },
+  {
+    "name": "Belurat- Tower Settlement",
+    "region": "Belurat- Tower Settlement",
+    "map": "m20_00_00_00",
+    "pos": [
+      -104.234,
+      43.915,
+      189.285
+    ]
+  },
+  {
+    "name": "Small Private Altar",
+    "region": "Belurat- Tower Settlement",
+    "map": "m20_00_00_00",
+    "pos": [
+      -6.913,
+      60.591,
+      143.423
+    ]
+  },
+  {
+    "name": "Stagefront",
+    "region": "Belurat- Tower Settlement",
+    "map": "m20_00_00_00",
+    "pos": [
+      -67.922,
+      118.1,
+      285.152
+    ]
+  },
+  {
+    "name": "Theatre of the Divine Beast",
+    "region": "Belurat- Tower Settlement",
+    "map": "m20_00_00_00",
+    "pos": [
+      -49.666,
+      118.115,
+      311.766
+    ]
+  },
+  {
+    "name": "Enir-Ilim: Outer Wall",
+    "region": "Enir-Ilim",
+    "map": "m20_01_00_00",
+    "pos": [
+      -172.404,
+      -15.023,
+      18.373
+    ]
+  },
+  {
+    "name": "First Rise",
+    "region": "Enir-Ilim",
+    "map": "m20_01_00_00",
+    "pos": [
+      -124.306,
+      22.98,
+      -84.518
+    ]
+  },
+  {
+    "name": "Spiral Rise",
+    "region": "Enir-Ilim",
+    "map": "m20_01_00_00",
+    "pos": [
+      -297.212,
+      64.793,
+      -83.084
+    ]
+  },
+  {
+    "name": "Cleansing Chamber Anteroom",
+    "region": "Enir-Ilim",
+    "map": "m20_01_00_00",
+    "pos": [
+      -322.264,
+      168.668,
+      -304.149
+    ]
+  },
+  {
+    "name": "Divine Gate Front Staircase",
+    "region": "Enir-Ilim",
+    "map": "m20_01_00_00",
+    "pos": [
+      -179.901,
+      287.463,
+      -197.921
+    ]
+  },
+  {
+    "name": "Gate of Divinity",
+    "region": "Enir-Ilim",
+    "map": "m20_01_00_00",
+    "pos": [
+      -228.894,
+      298.757,
+      -171.883
+    ]
+  },
+  {
+    "name": "Rauh Ancient Ruins- West",
+    "region": "Ancient Ruins of Rauh",
+    "map": "m61_45_45_00",
+    "pos": [
+      -19.414,
+      555.493,
+      75.079
+    ]
+  },
+  {
+    "name": "Ancient Ruins- Grand Stairway",
+    "region": "Ancient Ruins of Rauh",
+    "map": "m61_44_45_00",
+    "pos": [
+      111.072,
+      636.105,
+      37.273
+    ]
+  },
+  {
+    "name": "Church of the Bud- Main Entrance",
+    "region": "Ancient Ruins of Rauh",
+    "map": "m61_44_46_00",
+    "pos": [
+      -47.5,
+      625.023,
+      -56.692
+    ]
+  },
+  {
+    "name": "Church of the Bud",
+    "region": "Ancient Ruins of Rauh",
+    "map": "m61_44_45_00",
+    "pos": [
+      -56.377,
+      624.496,
+      124.193
+    ]
+  },
+  {
+    "name": "Ancient Ruins Base",
+    "region": "Rauh Base",
+    "map": "m61_48_47_00",
+    "pos": [
+      -89.672,
+      315.322,
+      -98.836
+    ]
+  },
+  {
+    "name": "Temple Town Ruins",
+    "region": "Rauh Base",
+    "map": "m61_45_46_00",
+    "pos": [
+      79.122,
+      292.188,
+      -117.198
+    ]
+  },
+  {
+    "name": "Ravine North",
+    "region": "Rauh Base",
+    "map": "m61_45_47_00",
+    "pos": [
+      -7.955,
+      303.895,
+      3.51
+    ]
+  },
+  {
+    "name": "Taylew's Ruined Forge",
+    "region": "Rauh Base",
+    "map": "m42_03_00_00",
+    "pos": [
+      -12.692,
+      344.3,
+      -80.884
+    ]
+  },
+  {
+    "name": "Highroad Cross",
+    "region": "Scadu Altus",
+    "map": "m61_48_45_00",
+    "pos": [
+      -21.934,
+      409.774,
+      -116.174
+    ]
+  },
+  {
+    "name": "Moorth Highway- South",
+    "region": "Scadu Altus",
+    "map": "m61_49_43_00",
+    "pos": [
+      -17.626,
+      385.589,
+      0.67
+    ]
+  },
+  {
+    "name": "Fort of Reprimand",
+    "region": "Scadu Altus",
+    "map": "m61_49_43_00",
+    "pos": [
+      51.235,
+      398.843,
+      -43.834
+    ]
+  },
+  {
+    "name": "Behind the Fort of Reprimand",
+    "region": "Scadu Altus",
+    "map": "m61_49_43_00",
+    "pos": [
+      82.46,
+      395.513,
+      -109.165
+    ]
+  },
+  {
+    "name": "Scaduview Cross",
+    "region": "Scadu Altus",
+    "map": "m61_50_43_00",
+    "pos": [
+      -23.023,
+      459.653,
+      -56.687
+    ]
+  },
+  {
+    "name": "Cathedral of Manus Metyr",
+    "region": "Scadu Altus",
+    "map": "m61_51_45_00",
+    "pos": [
+      -84.806,
+      472.0,
+      48.941
+    ]
+  },
+  {
+    "name": "Finger Birthing Grounds",
+    "region": "Scadu Altus",
+    "map": "m25_00_00_00",
+    "pos": [
+      9.867,
+      -0.5,
+      -2.08
+    ]
+  },
+  {
+    "name": "Castle Watering Hole",
+    "region": "Scadu Altus",
+    "map": "m61_49_47_00",
+    "pos": [
+      50.778,
+      259.608,
+      -103.868
+    ]
+  },
+  {
+    "name": "Darklight Catacombs",
+    "region": "Scadu Altus",
+    "map": "m40_02_00_00",
+    "pos": [
+      -40.036,
+      -35.695,
+      146.21
+    ]
+  },
+  {
+    "name": "Church Ruins",
+    "region": "Abyssal Woods",
+    "map": "m61_53_41_00",
+    "pos": [
+      -108.798,
+      -539.768,
+      -36.742
+    ]
+  },
+  {
+    "name": "Abyssal Woods",
+    "region": "Abyssal Woods",
+    "map": "m61_50_42_00",
+    "pos": [
+      114.773,
+      -551.988,
+      34.795
+    ]
+  },
+  {
+    "name": "Manse Hall",
+    "region": "Midra's Manse",
+    "map": "m28_00_00_00",
+    "pos": [
+      -4.152,
+      2.54,
+      -32.977
+    ]
+  },
+  {
+    "name": "Midra's Library",
+    "region": "Midra's Manse",
+    "map": "m28_00_00_00",
+    "pos": [
+      -19.905,
+      19.5,
+      -37.451
+    ]
+  },
+  {
+    "name": "Second Floor Chamber",
+    "region": "Midra's Manse",
+    "map": "m28_00_00_00",
+    "pos": [
+      -21.506,
+      15.5,
+      -56.404
+    ]
+  },
+  {
+    "name": "Discussion Chamber",
+    "region": "Midra's Manse",
+    "map": "m28_00_00_00",
+    "pos": [
+      -15.32,
+      16.5,
+      -125.51
+    ]
+  },
+  {
+    "name": "Storehouse- First Floor",
+    "region": "Specimen Storehouse",
+    "map": "m21_01_00_00",
+    "pos": [
+      193.026,
+      268.0,
+      258.483
+    ]
+  },
+  {
+    "name": "Storehouse- Fourth Floor",
+    "region": "Specimen Storehouse",
+    "map": "m21_01_00_00",
+    "pos": [
+      168.13,
+      298.0,
+      272.31
+    ]
+  },
+  {
+    "name": "Storehouse- Seventh Floor",
+    "region": "Specimen Storehouse",
+    "map": "m21_01_00_00",
+    "pos": [
+      181.74,
+      328.0,
+      305.67
+    ]
+  },
+  {
+    "name": "Dark Chamber Entrance",
+    "region": "Specimen Storehouse",
+    "map": "m21_01_00_00",
+    "pos": [
+      98.041,
+      351.75,
+      316.622
+    ]
+  },
+  {
+    "name": "Storehouse- Back Section",
+    "region": "Specimen Storehouse",
+    "map": "m21_01_00_00",
+    "pos": [
+      214.602,
+      278.085,
+      249.742
+    ]
+  },
+  {
+    "name": "Storehouse- Loft",
+    "region": "Specimen Storehouse",
+    "map": "m21_01_00_00",
+    "pos": [
+      217.365,
+      338.088,
+      249.627
+    ]
+  },
+  {
+    "name": "Messmer's Dark Chamber",
+    "region": "Specimen Storehouse",
+    "map": "m21_01_00_00",
+    "pos": [
+      83.38,
+      351.46,
+      368.96
+    ]
+  },
+  {
+    "name": "Scaduview",
+    "region": "Scaduview",
+    "map": "m61_49_48_00",
+    "pos": [
+      9.639,
+      581.045,
+      51.855
+    ]
+  },
+  {
+    "name": "Shadow Keep- Back Gate",
+    "region": "Scaduview",
+    "map": "m61_49_48_00",
+    "pos": [
+      43.606,
+      584.0,
+      -54.99
+    ]
+  }
+]
