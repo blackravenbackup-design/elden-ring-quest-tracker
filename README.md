@@ -27,24 +27,20 @@ A standalone Windows Rust DLL mod that tracks all quest progression in Elden Rin
 - data/quests.json - Quest database
 - mods/ - Output directory for game
 
-## Tool Locations
-
-- Game Directory: <Elden Ring Game Dir>
-- Mod Output: <Elden Ring Game Dir>\mods
-- esdtool: <tools_dir>\esdtool.exe
-- WitchyBND: <tools_dir>\WitchyBND.exe
-
 ## Building
 
+```bash
 cargo build --release
+```
 
-The compiled DLL will be at: target\release\elden_ring_quest_tracker.dll
+The compiled DLL will be at: `target\release\elden_ring_quest_tracker.dll`
 
 ## Deployment
 
-Copy to <Elden Ring Game Dir>\mods:
-- target\release\*.dll
-- data\quests.json
+Copy to `<Elden Ring Game Dir>\mods`:
+- `target\release\elden_ring_quest_tracker.dll`
+- `data\quests.json`
+- `mods\portraits\` (optional, for NPC portraits)
 
 ## Usage
 
