@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150">
+  <defs>
+    
+    <linearGradient id="whiteCircle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#f7f5f0" />
+      <stop offset="100%" stop-color="#e5dec9" />
+    </linearGradient>
+
+    
+    <filter id="circleShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
+  </defs>
+
+  
+  <circle cx="75" cy="75" r="56" fill="url(#whiteCircle)" stroke="#c8b996" stroke-width="1" filter="url(#circleShadow)" />
+</svg>

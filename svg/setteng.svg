@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150">
+  <defs>
+    
+    <radialGradient id="blackGoldBg" cx="50%" cy="50%" r="60%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#3b2d0c" />
+      <stop offset="55%" stop-color="#171206" />
+      <stop offset="100%" stop-color="#050402" />
+    </radialGradient>
+
+    
+    <linearGradient id="goldMetallic" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fce38a" />
+      <stop offset="35%" stop-color="#d4af37" />
+      <stop offset="70%" stop-color="#8c6d1f" />
+      <stop offset="100%" stop-color="#f3d266" />
+    </linearGradient>
+
+    
+    <filter id="gearShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.85" />
+    </filter>
+  </defs>
+
+  
+  <rect width="150" height="150" rx="18" fill="url(#blackGoldBg)" />
+
+  
+  <rect x="6" y="6" width="138" height="138" rx="14" fill="none" stroke="url(#goldMetallic)" stroke-width="1.5" opacity="0.55" />
+
+  
+  <rect x="2" y="2" width="146" height="146" rx="16" fill="none" stroke="url(#goldMetallic)" stroke-width="2.5" />
+
+  
+  <g transform="translate(75, 75)" filter="url(#gearShadow)">
+    
+    <g fill="url(#goldMetallic)">
+      <rect x="-6.5" y="-44" width="13" height="14" rx="2.5" transform="rotate(0)" />
+      <rect x="-6.5" y="-44" width="13" height="14" rx="2.5" transform="rotate(45)" />
+      <rect x="-6.5" y="-44" width="13" height="14" rx="2.5" transform="rotate(90)" />
+      <rect x="-6.5" y="-44" width="13" height="14" rx="2.5" transform="rotate(135)" />
+      <rect x="-6.5" y="-44" width="13" height="14" rx="2.5" transform="rotate(180)" />
+      <rect x="-6.5" y="-44" width="13" height="14" rx="2.5" transform="rotate(225)" />
+      <rect x="-6.5" y="-44" width="13" height="14" rx="2.5" transform="rotate(270)" />
+      <rect x="-6.5" y="-44" width="13" height="14" rx="2.5" transform="rotate(315)" />
+    </g>
+
+    
+    <path fill-rule="evenodd" d="M 0,-34 A 34,34 0 1,0 0,34 A 34,34 0 1,0 0,-34 Z 
+             M 0,-15 A 15,15 0 1,1 0,15 A 15,15 0 1,1 0,-15 Z" fill="url(#goldMetallic)" />
+
+    
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#171206" stroke-width="1.5" opacity="0.45" />
+    <circle cx="0" cy="0" r="15" fill="none" stroke="#fce38a" stroke-width="1" opacity="0.7" />
+  </g>
+</svg>

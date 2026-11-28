@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150">
+  <defs>
+    
+    <radialGradient id="blackGoldBg" cx="50%" cy="50%" r="60%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#3b2d0c" />
+      <stop offset="55%" stop-color="#171206" />
+      <stop offset="100%" stop-color="#050402" />
+    </radialGradient>
+
+    
+    <linearGradient id="goldMetallic" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fce38a" />
+      <stop offset="35%" stop-color="#d4af37" />
+      <stop offset="70%" stop-color="#8c6d1f" />
+      <stop offset="100%" stop-color="#f3d266" />
+    </linearGradient>
+
+    
+    <radialGradient id="socketRecess" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#040301" />
+      <stop offset="78%" stop-color="#0d0a04" />
+      <stop offset="100%" stop-color="#1f1809" />
+    </radialGradient>
+  </defs>
+
+  
+  <rect width="150" height="150" rx="18" fill="url(#blackGoldBg)" />
+
+  
+  <circle cx="75" cy="75" r="56" fill="url(#socketRecess)" stroke="url(#goldMetallic)" stroke-width="2" stroke-dasharray="6 4" opacity="0.85" />
+  <circle cx="75" cy="75" r="52" fill="none" stroke="#000000" stroke-width="2" opacity="0.7" />
+</svg>
