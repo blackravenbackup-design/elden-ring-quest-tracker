@@ -20,7 +20,7 @@ Read this file at the start of any new session to avoid repeating past mistakes.
 
 ## 3. Architecture Summary
 - **`src\overlay.rs`:** DX12 `hudhook` + `imgui` (`0.12.0`).
-  - Embedded font: `lemon_milk\LEMONMILK-Bold.otf` (`16.5px`).
+  - Font: Default ImGui font (`FontSource::DefaultFontData`, `16.5px`).
   - Embedded SVGs (`resvg 0.44`): `svg\epmty circle.svg`, `gold circle.svg`, `white circle.svg`, `plus.svg`, `setteng.svg`, `traking.svg`.
   - **Hotkeys:** Configurable `TOGGLE_HOTKEY_VK` (default `F1` + `Insert` backup) and `HIDE_HUD_HOTKEY_VK` (default `F2`, hides Compass/Beacon/Card for boss fights). **`ESC` must remain unhooked.**
   - **Auto-Track:** Evaluates all steps sorted by `chronological_order` and picks the first `!s.is_done`. When a pinned step completes (`step.is_done`), the pin is automatically cleared.

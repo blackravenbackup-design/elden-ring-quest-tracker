@@ -48,4 +48,3 @@ Copy to <Elden Ring Game Dir>\mods:
 
 - **License:** MIT (see `LICENSE`) for all mod source code, `quests.json`, and documentation.
 - **Game Data Disclaimer:** Extracted game data (`data/game_msb_master.json`, `data/chests_master.json`, `data/graces.json`, `tools/NPC/`) and character portraits (`mods/portraits/`) belong to **FromSoftware / Bandai Namco** and are included strictly for mod compatibility and reference.
-- **Font Requirement for Rebuilding:** `src/overlay.rs` embeds `lemon_milk/LEMONMILK-Bold.otf` via `include_bytes!`. To run `cargo build --release`, place an `.otf` font at `lemon_milk/LEMONMILK-Bold.otf` (or update the path in `src/overlay.rs`).
