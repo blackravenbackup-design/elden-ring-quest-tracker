@@ -376,12 +376,8 @@ impl ImguiRenderLoop for QuestOverlay {
         log_msg("4. ImGui context initialized");
         ctx.set_ini_filename(None);
 
-        ctx.fonts().add_font(&[imgui::FontSource::TtfData {
-            data: include_bytes!("../lemon_milk/LEMONMILK-Bold.otf"),
-            size_pixels: 16.5,
-            config: None,
-        }]);
-        log_msg("Loaded embedded LEMONMILK-Bold 16.5px font.");
+        ctx.fonts().add_font(&[imgui::FontSource::DefaultFontData { config: None }]);
+        log_msg("Loaded default ImGui font.");
 
         let mut load_svg = |svg_bytes: &[u8], size: u32| -> Option<imgui::TextureId> {
             let opt = resvg::usvg::Options::default();

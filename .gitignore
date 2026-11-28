@@ -1,2 +1,4 @@
 *.log
 quest_tracker_save.json
+target/
+
