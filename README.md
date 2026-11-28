@@ -2,6 +2,8 @@
 
 A standalone Windows Rust DLL mod that tracks all quest progression in Elden Ring and renders accurate 3D waypoint markers.
 
+> **Verification Status:** The **first 53 chronological steps** are fully checked and playtested in-game (coordinates, event flags, and ordering). Later steps are still being verified.
+
 ## Features
 
 - **Comprehensive Quest Tracking**: Main Story, NPC Quests, Side/World Quests, and Endings
